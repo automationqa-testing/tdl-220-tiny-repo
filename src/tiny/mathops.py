@@ -8,3 +8,7 @@ def is_even(n: int) -> bool:
 
 def subtract(a: int, b: int) -> int:
     return a - b
+
+
+def multiply(a: int, b: int) -> int:
+    return a * b
